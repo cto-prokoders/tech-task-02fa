@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Service Management",
+  "description": "Enterprise B2B service management platform delivering IT service architecture, cloud operations, and governance advisory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

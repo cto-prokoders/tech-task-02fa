@@ -1,0 +1,603 @@
+{
+  "siteSettings": {
+    "brandName": "Kestrel",
+    "legalName": "Kestrel Service Management",
+    "navItems": [
+      { "label": "Home", "href": "/" },
+      { "label": "Services", "href": "/services" },
+      { "label": "Blog", "href": "/blog" }
+    ],
+    "headerCta": {
+      "label": "Request Service",
+      "href": "/request"
+    },
+    "footerCopyright": "© 2026 Kestrel Service Management. All rights reserved.",
+    "defaultSeo": {
+      "title": "Kestrel Service Management — Enterprise B2B Service Operations",
+      "description": "Standardize IT service delivery, automate incident workflows, and enforce multi-vendor SLAs across distributed enterprise teams.",
+      "ogTitle": "Kestrel Service Management — Enterprise B2B Service Operations",
+      "ogDescription": "Standardize IT service delivery, automate incident workflows, and enforce multi-vendor SLAs across distributed enterprise teams.",
+      "ogImage": "/src/assets/images/hero_service_platform_1795509986002.jpg"
+    }
+  },
+  "pages": {
+    "home": {
+      "seo": {
+        "title": "Kestrel — Enterprise B2B Service Management Platform",
+        "description": "Design, govern, and scale enterprise IT service management, cloud operations, and multi-vendor SLA compliance.",
+        "ogTitle": "Kestrel — Enterprise B2B Service Management Platform",
+        "ogDescription": "Design, govern, and scale enterprise IT service management, cloud operations, and multi-vendor SLA compliance.",
+        "ogImage": "/src/assets/images/hero_service_platform_1795509986002.jpg"
+      },
+      "hero": {
+        "eyebrow": "Enterprise Service Management Platform",
+        "headline": "Structured service operations for multi-team enterprises",
+        "subheadline": "Kestrel unifies incident governance, cloud infrastructure operations, and multi-vendor SLA tracking into a single operational framework built for high-availability B2B organizations.",
+        "ctaLabel": "Request a Service",
+        "ctaHref": "/request",
+        "imageUrl": "/src/assets/images/hero_service_platform_1795509986002.jpg",
+        "imageAlt": "Enterprise operations team collaborating around a dark oak conference table overlooking a city skyline"
+      },
+      "featuredServicesSection": {
+        "heading": "Featured Services",
+        "subheading": "Production-tested operational engagements delivered with measurable SLA targets and dedicated engineering oversight.",
+        "viewAllLabel": "View all services"
+      },
+      "latestBlogSection": {
+        "heading": "Latest Operational Briefings",
+        "subheading": "Field notes on incident architecture, vendor SLA governance, and enterprise service economics.",
+        "viewAllLabel": "View all articles"
+      },
+      "ctaSection": {
+        "heading": "Scope your next operational engagement",
+        "description": "Share your current service architecture, target SLAs, and delivery timeline. Our engineering leads respond with a structured scoping plan within one business day.",
+        "buttonLabel": "Submit a Service Request",
+        "buttonHref": "/request"
+      }
+    },
+    "services": {
+      "seo": {
+        "title": "Services — Kestrel Service Management",
+        "description": "Explore enterprise ITSM modernization, managed cloud operations, vendor SLA governance, and incident automation services.",
+        "ogTitle": "Enterprise Service Catalog — Kestrel",
+        "ogDescription": "Explore enterprise ITSM modernization, managed cloud operations, vendor SLA governance, and incident automation services.",
+        "ogImage": "/src/assets/images/service_itsm_architecture_1795509985985.jpg"
+      },
+      "header": {
+        "heading": "Enterprise Service Catalog",
+        "subheading": "Modular service management engagements engineered to stabilize critical infrastructure, standardize workflows, and enforce accountability across internal and vendor teams."
+      }
+    },
+    "blog": {
+      "seo": {
+        "title": "Blog — Operational Briefings | Kestrel",
+        "description": "Technical briefings on enterprise ITSM, SRE governance, SLA design, and service portfolio management.",
+        "ogTitle": "Operational Briefings — Kestrel Blog",
+        "ogDescription": "Technical briefings on enterprise ITSM, SRE governance, SLA design, and service portfolio management.",
+        "ogImage": "/src/assets/images/blog_editorial_ops_1795509987245.jpg"
+      },
+      "header": {
+        "heading": "Operational Briefings",
+        "subheading": "Research, architecture frameworks, and post-implementation analyses from our service delivery teams.",
+        "allCategoriesLabel": "All Categories"
+      }
+    },
+    "request": {
+      "seo": {
+        "title": "Request a Service — Kestrel Service Management",
+        "description": "Submit a service scoping request for enterprise ITSM architecture, managed cloud operations, or vendor SLA governance.",
+        "ogTitle": "Request a Service — Kestrel",
+        "ogDescription": "Submit a service scoping request for enterprise ITSM architecture, managed cloud operations, or vendor SLA governance.",
+        "ogImage": "/src/assets/images/service_vendor_governance_1795509986609.jpg"
+      },
+      "header": {
+        "heading": "Request a Service Engagement",
+        "subheading": "Provide your organization context and operational scope. A principal service architect will review your requirements and follow up with an engagement brief."
+      },
+      "formConfig": {
+        "timelines": [
+          "Immediate (Within 2 weeks)",
+          "1 to 2 months",
+          "3 to 6 months",
+          "Flexible / Exploratory"
+        ],
+        "budgetRanges": [
+          "Under $25,000",
+          "$25,000 – $75,000",
+          "$75,000 – $150,000",
+          "$150,000+"
+        ],
+        "privacyConsentText": "I consent to Kestrel processing my contact details and project scope for the purpose of evaluating and responding to this service request.",
+        "submitLabel": "Submit Service Request",
+        "successHeading": "Service request received",
+        "successMessage": "Your scoping request has been recorded by our operations desk. A principal service architect will contact you via business email within one business day."
+      }
+    }
+  },
+  "services": [
+    {
+      "id": "svc-01",
+      "slug": "enterprise-itsm-modernization",
+      "status": "published",
+      "featured": true,
+      "order": 1,
+      "title": "Enterprise ITSM Modernization",
+      "category": "ITSM Architecture",
+      "shortDescription": "Consolidate fragmented ticketing queues, CMDB topology, and change advisory gates into a unified ITIL-aligned service desk.",
+      "fullDescription": "Legacy ticketing platforms often fracture engineering workflows across dozens of unlinked queues and manual approval spreadsheets. We redesign your end-to-end service catalog, rebuild dependency-aware CMDB mappings, and implement automated routing rules so incident, problem, and change records flow cleanly across L1–L3 teams.",
+      "deliveryModel": "Dedicated Principal Architect + Implementation Squad",
+      "responseSla": "15-minute P1 escalation alignment",
+      "typicalDuration": "8 to 12 weeks",
+      "deliverables": [
+        "Unified multi-tier service catalog taxonomy and intake schemas",
+        "Automated incident classification, priority matrix, and escalation policies",
+        "Dependency-mapped CMDB baseline integrated with CI/CD pipelines",
+        "Change Enablement workflow with risk-tiered automated approvals"
+      ],
+      "outcomes": [
+        { "metric": "-42%", "label": "Mean time to route P1/P2 tickets within 90 days" },
+        { "metric": "99.4%", "label": "CMDB asset ownership accuracy across production services" },
+        { "metric": "3.2x", "label": "Faster standard change approval cycle" }
+      ],
+      "imageUrl": "/src/assets/images/service_itsm_architecture_1795509985985.jpg",
+      "imageAlt": "Enterprise service operations studio with dual-monitor engineering workstations",
+      "seo": {
+        "title": "Enterprise ITSM Modernization — Kestrel Services",
+        "description": "Consolidate ticketing queues, CMDB topology, and automated change gates into an enterprise-grade ITSM architecture.",
+        "ogTitle": "Enterprise ITSM Modernization — Kestrel",
+        "ogDescription": "Consolidate ticketing queues, CMDB topology, and automated change gates into an enterprise-grade ITSM architecture.",
+        "ogImage": "/src/assets/images/service_itsm_architecture_1795509985985.jpg"
+      }
+    },
+    {
+      "id": "svc-02",
+      "slug": "managed-cloud-reliability-operations",
+      "status": "published",
+      "featured": true,
+      "order": 2,
+      "title": "Managed Cloud & SRE Operations",
+      "category": "Cloud Operations",
+      "shortDescription": "24/7 production reliability engineering, SLO error-budget governance, and multi-region failover orchestration.",
+      "fullDescription": "Our embedded Site Reliability Engineering teams take operational ownership of mission-critical cloud workloads across AWS, GCP, and hybrid Kubernetes clusters. We establish deterministic observability, eliminate alert fatigue through runbook automation, and conduct quarterly disaster-recovery game days.",
+      "deliveryModel": "24/7 Follow-the-Sun SRE Pod",
+      "responseSla": "Under 10 minutes for Severity 1 alerts",
+      "typicalDuration": "Ongoing retainer (6-month minimum)",
+      "deliverables": [
+        "Service Level Objective (SLO) and error-budget policy framework",
+        "Unified telemetry pipeline across logs, metrics, and distributed traces",
+        "Automated remediation runbooks for recurring infrastructure faults",
+        "Quarterly multi-region failover verification and capacity modeling"
+      ],
+      "outcomes": [
+        { "metric": "99.98%", "label": "Sustained production availability across tier-1 workloads" },
+        { "metric": "-61%", "label": "Reduction in non-actionable paging alerts over 2 quarters" }
+      ],
+      "imageUrl": "/src/assets/images/service_cloud_operations_1795509986161.jpg",
+      "imageAlt": "Enterprise cloud infrastructure server corridor with clean glass partitions",
+      "seo": {
+        "title": "Managed Cloud & SRE Operations — Kestrel Services",
+        "description": "24/7 production reliability engineering, SLO governance, and automated incident remediation for cloud infrastructure.",
+        "ogTitle": "Managed Cloud & SRE Operations — Kestrel",
+        "ogDescription": "24/7 production reliability engineering, SLO governance, and automated incident remediation for cloud infrastructure.",
+        "ogImage": "/src/assets/images/service_cloud_operations_1795509986161.jpg"
+      }
+    },
+    {
+      "id": "svc-03",
+      "slug": "multi-vendor-sla-governance",
+      "status": "published",
+      "featured": true,
+      "order": 3,
+      "title": "Multi-Vendor SLA Governance",
+      "category": "SLA Governance",
+      "shortDescription": "Standardize supplier obligations, operational level agreements, and automated breach reporting across external managed providers.",
+      "fullDescription": "When critical business services span multiple external integrators, BPO partners, and SaaS vendors, accountability gaps appear at handoff boundaries. Kestrel establishes harmonized Service Level Agreements, real-time cross-vendor handoff telemetry, and quarterly executive scorecards tied to contractual remedies.",
+      "deliveryModel": "Governance Lead + Integration Engineer",
+      "responseSla": "Same-day contractual SLA audit support",
+      "typicalDuration": "6 to 10 weeks",
+      "deliverables": [
+        "Cross-vendor Operational Level Agreement (OLA) dependency matrix",
+        "Automated SLA clock-stop and breach attribution telemetry",
+        "Monthly supplier performance ledger with contractual credit tracking",
+        "Executive governance charter and quarterly business review cadence"
+      ],
+      "outcomes": [
+        { "metric": "100%", "label": "Auditability of third-party vendor response and resolution clocks" },
+        { "metric": "$380K", "label": "Average annual SLA credit recovery and leakage prevention" }
+      ],
+      "imageUrl": "/src/assets/images/service_vendor_governance_1795509986609.jpg",
+      "imageAlt": "Slate stone architectural desk with structured service governance blueprints",
+      "seo": {
+        "title": "Multi-Vendor SLA Governance — Kestrel Services",
+        "description": "Harmonize supplier SLAs, cross-vendor handoffs, and automated compliance reporting across external service providers.",
+        "ogTitle": "Multi-Vendor SLA Governance — Kestrel",
+        "ogDescription": "Harmonize supplier SLAs, cross-vendor handoffs, and automated compliance reporting across external service providers.",
+        "ogImage": "/src/assets/images/service_vendor_governance_1795509986609.jpg"
+      }
+    },
+    {
+      "id": "svc-04",
+      "slug": "automated-incident-orchestration",
+      "status": "published",
+      "featured": false,
+      "order": 4,
+      "title": "Automated Incident Orchestration",
+      "category": "Incident Response",
+      "shortDescription": "Connect monitoring telemetry directly to on-call rotations, war-room provisioning, and structured post-incident reviews.",
+      "fullDescription": "Slow manual triage turns localized faults into enterprise outages. We architect event-driven incident orchestration pipelines that correlate noisy alerts into single incidents, page the exact owning service squad, assemble diagnostic context automatically, and capture blameless post-mortem actions.",
+      "deliveryModel": "Automation Architect + Integrations Specialist",
+      "responseSla": "Sub-60-second alert-to-escalation pipeline",
+      "typicalDuration": "4 to 8 weeks",
+      "deliverables": [
+        "Event correlation and alert deduplication ruleset",
+        "Automated bridge room, status communication, and stakeholder routing",
+        "Blameless post-incident review templates with tracked corrective actions"
+      ],
+      "outcomes": [
+        { "metric": "-48%", "label": "Mean time to assemble and diagnose Severity 1 incidents" },
+        { "metric": "94%", "label": "Corrective action completion rate within 30 days" }
+      ],
+      "imageUrl": "/src/assets/images/service_cloud_operations_1795509986161.jpg",
+      "imageAlt": "High-availability infrastructure corridor supporting automated incident orchestration",
+      "seo": {
+        "title": "Automated Incident Orchestration — Kestrel Services",
+        "description": "Eliminate manual triage with event-driven incident routing, alert correlation, and structured post-incident workflows.",
+        "ogTitle": "Automated Incident Orchestration — Kestrel",
+        "ogDescription": "Eliminate manual triage with event-driven incident routing, alert correlation, and structured post-incident workflows.",
+        "ogImage": "/src/assets/images/service_cloud_operations_1795509986161.jpg"
+      }
+    },
+    {
+      "id": "svc-05",
+      "slug": "enterprise-service-desk-consolidation",
+      "status": "published",
+      "featured": false,
+      "order": 5,
+      "title": "Service Desk Consolidation",
+      "category": "ITSM Architecture",
+      "shortDescription": "Unify post-merger IT, HR, and facilities request portals into one governed intake experience with zero ticket loss.",
+      "fullDescription": "Following acquisitions or regional expansion, enterprises frequently operate redundant service desks with inconsistent access controls. We migrate historical ticket archives, unify identity-backed request portals, and establish shared fulfillment workflows without disrupting active employee support.",
+      "deliveryModel": "Migration Lead + Portal Engineering Team",
+      "responseSla": "Zero-downtime weekend cutover execution",
+      "typicalDuration": "8 to 14 weeks",
+      "deliverables": [
+        "Consolidated employee service portal with role-based catalog visibility",
+        "Lossless historical ticket and knowledge base migration pipeline",
+        "Unified fulfillment queues across IT, Security, and Workplace Operations"
+      ],
+      "outcomes": [
+        { "metric": "-34%", "label": "Annual software licensing and tool maintenance spend" },
+        { "metric": "89%", "label": "Self-service catalog adoption within 60 days of launch" }
+      ],
+      "imageUrl": "/src/assets/images/service_itsm_architecture_1795509985985.jpg",
+      "imageAlt": "Modernized service desk operations room",
+      "seo": {
+        "title": "Service Desk Consolidation — Kestrel Services",
+        "description": "Unify multi-entity IT, HR, and operations service desks into one governed enterprise request portal.",
+        "ogTitle": "Service Desk Consolidation — Kestrel",
+        "ogDescription": "Unify multi-entity IT, HR, and operations service desks into one governed enterprise request portal.",
+        "ogImage": "/src/assets/images/service_itsm_architecture_1795509985985.jpg"
+      }
+    },
+    {
+      "id": "svc-06",
+      "slug": "compliance-and-change-audit-readiness",
+      "status": "published",
+      "featured": false,
+      "order": 6,
+      "title": "Compliance & Change Audit Readiness",
+      "category": "SLA Governance",
+      "shortDescription": "Embed continuous SOC 2, ISO 27001, and change-control evidence collection directly inside daily engineering workflows.",
+      "fullDescription": "Manual audit preparation pulls senior engineers off product delivery for weeks every year. We configure automated evidence capture across pull requests, production deployments, and access reviews so compliance artifacts are generated continuously as a natural byproduct of governed service operations.",
+      "deliveryModel": "Governance Architect + Compliance Automation Engineer",
+      "responseSla": "Continuous daily control verification",
+      "typicalDuration": "6 weeks",
+      "deliverables": [
+        "Automated segregation-of-duties and peer-review verification gates",
+        "Immutable change record linking tickets, commits, and deployment logs",
+        "Quarterly access recertification and privileged escalation audit trails"
+      ],
+      "outcomes": [
+        { "metric": "-75%", "label": "Engineering hours spent gathering quarterly audit evidence" },
+        { "metric": "0", "label": "Material change-management exceptions across external audits" }
+      ],
+      "imageUrl": "/src/assets/images/service_vendor_governance_1795509986609.jpg",
+      "imageAlt": "Structured operational blueprints and governance documentation on a stone desk",
+      "seo": {
+        "title": "Compliance & Change Audit Readiness — Kestrel Services",
+        "description": "Automate SOC 2 and ISO 27001 change-control evidence directly inside your service management workflows.",
+        "ogTitle": "Compliance & Change Audit Readiness — Kestrel",
+        "ogDescription": "Automate SOC 2 and ISO 27001 change-control evidence directly inside your service management workflows.",
+        "ogImage": "/src/assets/images/service_vendor_governance_1795509986609.jpg"
+      }
+    }
+  ],
+  "blogCategories": [
+    { "id": "cat-1", "slug": "itsm-architecture", "name": "ITSM Architecture" },
+    { "id": "cat-2", "slug": "cloud-operations", "name": "Cloud Operations" },
+    { "id": "cat-3", "slug": "sla-governance", "name": "SLA Governance" },
+    { "id": "cat-4", "slug": "incident-response", "name": "Incident Response" }
+  ],
+  "blogPosts": [
+    {
+      "id": "post-01",
+      "slug": "designing-dependency-aware-cmdb-models",
+      "status": "published",
+      "publishedAt": "2026-10-18",
+      "readingTimeMinutes": 6,
+      "title": "Designing Dependency-Aware CMDB Models That Engineers Actually Maintain",
+      "excerpt": "Why traditional asset spreadsheets decay within months—and how automated CI/CD discovery keeps service topology accurate.",
+      "categorySlug": "itsm-architecture",
+      "categoryName": "ITSM Architecture",
+      "author": {
+        "name": "Hannah Lindqvist",
+        "role": "Principal Service Architect"
+      },
+      "coverImageUrl": "/src/assets/images/blog_editorial_ops_1795509987245.jpg",
+      "coverImageAlt": "Two enterprise technology architects reviewing service topology diagrams on a glass wall",
+      "sections": [
+        {
+          "heading": "Why manual configuration databases fail",
+          "paragraphs": [
+            "Most enterprise Configuration Management Databases fail not because of tooling limitations, but because they rely on human form entry after infrastructure has already shipped. Within ninety days of a manual audit, ephemeral containers, microservice splits, and cloud account migrations render static spreadsheets obsolete.",
+            "When responders cannot trust the ownership record during a Severity 1 outage, they bypass the service catalog entirely and rely on tribal memory in chat channels."
+          ]
+        },
+        {
+          "heading": "Binding topology to deployment pipelines",
+          "paragraphs": [
+            "Durable CMDB architectures invert the workflow: every production repository declares a minimal service manifest—owner squad, tier classification, upstream dependencies, and escalation policy—validated directly in continuous integration.",
+            "Updates propagate automatically to the service catalog whenever infrastructure changes, keeping operational records synchronized without adding administrative overhead to delivery teams."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Designing Dependency-Aware CMDB Models — Kestrel Blog",
+        "description": "How automated CI/CD discovery and service manifests keep enterprise CMDB topology accurate over time.",
+        "ogTitle": "Designing Dependency-Aware CMDB Models",
+        "ogDescription": "How automated CI/CD discovery and service manifests keep enterprise CMDB topology accurate over time.",
+        "ogImage": "/src/assets/images/blog_editorial_ops_1795509987245.jpg"
+      }
+    },
+    {
+      "id": "post-02",
+      "slug": "structuring-multi-vendor-ola-boundaries",
+      "status": "published",
+      "publishedAt": "2026-10-04",
+      "readingTimeMinutes": 5,
+      "title": "Structuring Multi-Vendor OLA Boundaries Without Handoff Blind Spots",
+      "excerpt": "How to align internal SRE squads and external managed service providers around shared response clocks and explicit escalation triggers.",
+      "categorySlug": "sla-governance",
+      "categoryName": "SLA Governance",
+      "author": {
+        "name": "Marcus Vance",
+        "role": "Director of Vendor Governance"
+      },
+      "coverImageUrl": "/src/assets/images/service_vendor_governance_1795509986609.jpg",
+      "coverImageAlt": "Service blueprints and SLA governance documentation on a stone desk",
+      "sections": [
+        {
+          "heading": "The hidden latency of boundary handoffs",
+          "paragraphs": [
+            "Even when every supplier meets its individual contract target, end-user resolution can still stall for hours if tickets bounce between network, database, and application vendors without a shared Operational Level Agreement.",
+            "Effective governance models measure total elapsed customer downtime alongside per-vendor hold times, making handoff friction immediately visible during monthly reviews."
+          ]
+        },
+        {
+          "heading": "Defining deterministic clock-stop rules",
+          "paragraphs": [
+            "Ambiguous clock-stop clauses invite endless disputes over SLA credits. Standardize exact conditions under which a ticket enters 'Pending Customer' or 'Awaiting Third Party', backed by automated timestamp logs."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Structuring Multi-Vendor OLA Boundaries — Kestrel Blog",
+        "description": "Eliminate handoff blind spots between internal teams and external vendors with deterministic OLA boundaries.",
+        "ogTitle": "Structuring Multi-Vendor OLA Boundaries",
+        "ogDescription": "Eliminate handoff blind spots between internal teams and external vendors with deterministic OLA boundaries.",
+        "ogImage": "/src/assets/images/service_vendor_governance_1795509986609.jpg"
+      }
+    },
+    {
+      "id": "post-03",
+      "slug": "reducing-mean-time-to-resolution-in-distributed-teams",
+      "status": "published",
+      "publishedAt": "2026-09-21",
+      "readingTimeMinutes": 7,
+      "title": "Reducing Mean Time to Resolution Across Distributed On-Call Rotations",
+      "excerpt": "Practical telemetry enrichment and automated diagnostic runbooks that cut P1 triage latency across regional operations centers.",
+      "categorySlug": "incident-response",
+      "categoryName": "Incident Response",
+      "author": {
+        "name": "Priya Nair",
+        "role": "Lead Incident Reliability Engineer"
+      },
+      "coverImageUrl": "/src/assets/images/service_cloud_operations_1795509986161.jpg",
+      "coverImageAlt": "Enterprise cloud infrastructure aisle supporting distributed incident operations",
+      "sections": [
+        {
+          "heading": "Context before the page fires",
+          "paragraphs": [
+            "An engineer woken at 03:00 spends the first twelve minutes hunting for recent deployments, error-rate graphs, and service owners unless that context arrives inside the initial alert payload.",
+            "Attaching recent commit hashes, dependency health, and rollback links directly to the incident record eliminates repetitive manual queries during high-stress outages."
+          ]
+        },
+        {
+          "heading": "Structured handovers across time zones",
+          "paragraphs": [
+            "Follow-the-sun operations succeed when shift handovers rely on standardized situation summaries rather than scrolling through hundreds of chat messages."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Reducing MTTR in Distributed On-Call Teams — Kestrel Blog",
+        "description": "How automated telemetry enrichment and structured handover protocols lower incident resolution times.",
+        "ogTitle": "Reducing MTTR in Distributed On-Call Teams",
+        "ogDescription": "How automated telemetry enrichment and structured handover protocols lower incident resolution times.",
+        "ogImage": "/src/assets/images/service_cloud_operations_1795509986161.jpg"
+      }
+    },
+    {
+      "id": "post-04",
+      "slug": "error-budget-policies-for-b2b-platforms",
+      "status": "published",
+      "publishedAt": "2026-09-08",
+      "readingTimeMinutes": 6,
+      "title": "Operationalizing Error-Budget Policies for B2B SaaS Platforms",
+      "excerpt": "Aligning product release velocity with enterprise reliability commitments using quantifiable SLO burn-rate thresholds.",
+      "categorySlug": "cloud-operations",
+      "categoryName": "Cloud Operations",
+      "author": {
+        "name": "David Kowalski",
+        "role": "Staff Cloud Operations Engineer"
+      },
+      "coverImageUrl": "/src/assets/images/service_itsm_architecture_1795509985985.jpg",
+      "coverImageAlt": "Engineering team reviewing cloud reliability metrics",
+      "sections": [
+        {
+          "heading": "Moving past binary uptime promises",
+          "paragraphs": [
+            "A flat 99.9% uptime figure rarely captures how B2B customers experience degraded API latency or intermittent webhook delivery delays. Service Level Indicators should reflect the user journeys that drive revenue.",
+            "When an error budget burns faster than the agreed weekly threshold, automated release gates shift engineering focus temporarily toward stability work."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Operationalizing Error-Budget Policies — Kestrel Blog",
+        "description": "Balance feature velocity and enterprise reliability commitments using SLO burn-rate governance.",
+        "ogTitle": "Operationalizing Error-Budget Policies",
+        "ogDescription": "Balance feature velocity and enterprise reliability commitments using SLO burn-rate governance.",
+        "ogImage": "/src/assets/images/service_itsm_architecture_1795509985985.jpg"
+      }
+    },
+    {
+      "id": "post-05",
+      "slug": "automating-risk-tiered-change-enablement",
+      "status": "published",
+      "publishedAt": "2026-08-25",
+      "readingTimeMinutes": 5,
+      "title": "Automating Risk-Tiered Change Enablement Without Weekly CAB Bottlenecks",
+      "excerpt": "Replacing manual weekly change advisory board meetings with automated risk scoring and pre-approved standard deployments.",
+      "categorySlug": "itsm-architecture",
+      "categoryName": "ITSM Architecture",
+      "author": {
+        "name": "Hannah Lindqvist",
+        "role": "Principal Service Architect"
+      },
+      "coverImageUrl": "/src/assets/images/blog_editorial_ops_1795509987245.jpg",
+      "coverImageAlt": "Architects mapping automated change approval workflows on glass board",
+      "sections": [
+        {
+          "heading": "Why weekly CAB meetings create larger incidents",
+          "paragraphs": [
+            "Batching dozens of unrelated infrastructure changes into a single Tuesday review window increases blast radius and delays urgent fixes. Automated risk scoring evaluates test coverage, blast radius, and deployment history in seconds.",
+            "Low-risk standard changes proceed automatically with full audit logs, reserving human executive review strictly for high-impact architectural migrations."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Automating Risk-Tiered Change Enablement — Kestrel Blog",
+        "description": "Replace slow manual CAB bottlenecks with automated risk scoring and compliant change governance.",
+        "ogTitle": "Automating Risk-Tiered Change Enablement",
+        "ogDescription": "Replace slow manual CAB bottlenecks with automated risk scoring and compliant change governance.",
+        "ogImage": "/src/assets/images/blog_editorial_ops_1795509987245.jpg"
+      }
+    },
+    {
+      "id": "post-06",
+      "slug": "taming-alert-fatigue-in-hybrid-cloud-estates",
+      "status": "published",
+      "publishedAt": "2026-08-11",
+      "readingTimeMinutes": 6,
+      "title": "Taming Alert Fatigue Across Hybrid Cloud and On-Premise Estates",
+      "excerpt": "How event correlation and symptom-based paging cut redundant notifications by more than half across enterprise operations.",
+      "categorySlug": "cloud-operations",
+      "categoryName": "Cloud Operations",
+      "author": {
+        "name": "David Kowalski",
+        "role": "Staff Cloud Operations Engineer"
+      },
+      "coverImageUrl": "/src/assets/images/service_cloud_operations_1795509986161.jpg",
+      "coverImageAlt": "Modern enterprise data center corridor",
+      "sections": [
+        {
+          "heading": "Page on customer symptoms, log internal causes",
+          "paragraphs": [
+            "CPU spikes on a single redundant node rarely warrant waking an engineer at night if auto-scaling absorbs the load seamlessly. Distinguishing urgent customer-facing symptoms from informational capacity signals protects responder focus."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Taming Alert Fatigue in Hybrid Cloud Estates — Kestrel Blog",
+        "description": "Cut redundant paging alerts with symptom-based monitoring and automated event correlation.",
+        "ogTitle": "Taming Alert Fatigue in Hybrid Cloud Estates",
+        "ogDescription": "Cut redundant paging alerts with symptom-based monitoring and automated event correlation.",
+        "ogImage": "/src/assets/images/service_cloud_operations_1795509986161.jpg"
+      }
+    },
+    {
+      "id": "post-07",
+      "slug": "audit-ready-change-trails-for-soc2-and-iso27001",
+      "status": "published",
+      "publishedAt": "2026-07-29",
+      "readingTimeMinutes": 5,
+      "title": "Building Audit-Ready Change Trails for SOC 2 and ISO 27001 Controls",
+      "excerpt": "Linking service tickets, code reviews, and production deployment artifacts automatically to eliminate pre-audit fire drills.",
+      "categorySlug": "sla-governance",
+      "categoryName": "SLA Governance",
+      "author": {
+        "name": "Marcus Vance",
+        "role": "Director of Vendor Governance"
+      },
+      "coverImageUrl": "/src/assets/images/service_vendor_governance_1795509986609.jpg",
+      "coverImageAlt": "Compliance blueprints and governance workbook on stone desk",
+      "sections": [
+        {
+          "heading": "Continuous evidence collection by design",
+          "paragraphs": [
+            "When deployment pipelines require a linked ticket ID and verified peer approval before promoting to production, compliance evidence becomes immutable and searchable year-round."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Audit-Ready Change Trails for SOC 2 and ISO 27001 — Kestrel Blog",
+        "description": "Connect ticketing records, peer reviews, and deployments for continuous compliance audit readiness.",
+        "ogTitle": "Audit-Ready Change Trails for SOC 2 and ISO 27001",
+        "ogDescription": "Connect ticketing records, peer reviews, and deployments for continuous compliance audit readiness.",
+        "ogImage": "/src/assets/images/service_vendor_governance_1795509986609.jpg"
+      }
+    },
+    {
+      "id": "post-08",
+      "slug": "running-blameless-post-incident-reviews-that-ship-fixes",
+      "status": "published",
+      "publishedAt": "2026-07-14",
+      "readingTimeMinutes": 6,
+      "title": "Running Blameless Post-Incident Reviews That Actually Ship Corrective Fixes",
+      "excerpt": "Turning retrospective documents into prioritized engineering work with executive sponsorship and 30-day completion tracking.",
+      "categorySlug": "incident-response",
+      "categoryName": "Incident Response",
+      "author": {
+        "name": "Priya Nair",
+        "role": "Lead Incident Reliability Engineer"
+      },
+      "coverImageUrl": "/src/assets/images/service_itsm_architecture_1795509985985.jpg",
+      "coverImageAlt": "Operations engineering specialists collaborating in studio",
+      "sections": [
+        {
+          "heading": "Closing the loop on operational debt",
+          "paragraphs": [
+            "A post-incident review that ends with a shared document but no assigned backlog owner guarantees the same failure mode will recur. Every high-severity review should produce a concise set of bounded, funded corrective actions reviewed weekly."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Blameless Post-Incident Reviews That Ship Fixes — Kestrel Blog",
+        "description": "Ensure post-incident reviews translate into completed reliability improvements with clear ownership.",
+        "ogTitle": "Blameless Post-Incident Reviews That Ship Fixes",
+        "ogDescription": "Ensure post-incident reviews translate into completed reliability improvements with clear ownership.",
+        "ogImage": "/src/assets/images/service_itsm_architecture_1795509985985.jpg"
+      }
+    }
+  ]
+}
